@@ -32,7 +32,7 @@ export default function Navbar() {
         <Link href="/" className="text-xl md:text-2xl font-bold" style={{ color: colors.primary }}>
          JSProjectForge
         </Link>
-
+  
         {/* Desktop Menu */}
         <ul className="hidden md:flex gap-6 text-base lg:text-lg font-medium">
           {navLinks.map((link) => (
